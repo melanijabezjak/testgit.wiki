@@ -1,1 +1,0 @@
-Spletna trgovina Laptop je namenjena iskanju in nakupu prenosnih računalnikov. Spletno trgovino so ustvarili družinski člani, katere prenosni računalniki zelo zanimajo. Svojim bodočim kupcem želijo ponuditi čim boljše prenosnike po čim boljši ceni.
