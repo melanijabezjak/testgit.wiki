@@ -11,3 +11,7 @@ Zavzema se za bodoče potrošnike oziroma bodoče kupce, katerim želijo ponudit
 * Lenovo podstran
 * Košarica
 * Prijavo na novice in novosti na katere se lahko uporabnik naroči
+
+Uporabni viri:
+* https://www.apple.com/si/macbook-pro/
+* https://www.lenovo.com/si/sl/laptops/thinkpad/x-series/X390/p/22TP2TX3900
